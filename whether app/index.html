@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather App | Shibi J</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="weather-card">
+
+    <!-- Search -->
+
+    <div class="search-box">
+
+        <input
+        type="text"
+        id="city"
+        placeholder="Enter City Name">
+
+        <button id="searchBtn">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+    </div>
+
+    <!-- Current Location -->
+
+    <button id="locationBtn">
+        <i class="fa-solid fa-location-crosshairs"></i>
+        Use Current Location
+    </button>
+
+    <p id="error"></p>
+
+    <!-- Current Weather -->
+<div id="loader" class="loader"></div>
+    <div class="weather">
+
+        <img
+        id="weatherIcon"
+        src="https://openweathermap.org/img/wn/01d@2x.png"
+        alt="Weather Icon">
+
+        <h1 id="temperature">--°C</h1>
+
+        <h2 id="cityName">Search a City</h2>
+
+        <p id="description">Weather Description</p>
+
+    </div>
+
+    <!-- Weather Details -->
+
+    <div class="details">
+
+        <div class="detail-card">
+            <i class="fa-solid fa-water"></i>
+            <h3>Humidity</h3>
+            <p id="humidity">--%</p>
+        </div>
+
+        <div class="detail-card">
+            <i class="fa-solid fa-wind"></i>
+            <h3>Wind</h3>
+            <p id="wind">-- km/h</p>
+        </div>
+
+        <div class="detail-card">
+            <i class="fa-solid fa-temperature-half"></i>
+            <h3>Feels Like</h3>
+            <p id="feelsLike">--°C</p>
+        </div>
+
+        <div class="detail-card">
+            <i class="fa-solid fa-eye"></i>
+            <h3>Visibility</h3>
+            <p id="visibility">-- km</p>
+        </div>
+
+    </div>
+
+    <!-- Bottom Details -->
+
+    <div class="bottom-details">
+
+        <div>
+            <h4>Sunrise</h4>
+            <p id="sunrise">--:--</p>
+        </div>
+
+        <div>
+            <h4>Sunset</h4>
+            <p id="sunset">--:--</p>
+        </div>
+
+        <div>
+            <h4>Pressure</h4>
+            <p id="pressure">----</p>
+        </div>
+
+    </div>
+
+    <!-- 5 Day Forecast -->
+
+    <div class="forecast">
+
+        <h3>5-Day Forecast</h3>
+
+        <div id="forecastContainer">
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
